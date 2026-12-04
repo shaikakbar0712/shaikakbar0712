@@ -1,8 +1,8 @@
 # Hi 👋, I'm Shaik Akbar
 
-### 💻 Aspiring Software Developer | B.Tech Information Technology
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&width=750&lines=Aspiring+Full+Stack+Developer;Java+%7C+React.js+%7C+Web+Development;B.Tech+Information+Technology;Building+Practical+Applications)](https://git.io/typing-svg)
 
-I'm a final-year Information Technology student passionate about software development, web technologies, and building practical applications.
+I'm a final-year B.Tech Information Technology student with hands-on experience in developing web applications and machine learning projects through academic work and internships. Interested in software development, problem-solving, and building practical applications.
 
 🌐 **Portfolio:** [Visit My Portfolio](https://shaikakbar0712.github.io/portfolio/)
 
@@ -40,7 +40,8 @@ I'm a final-year Information Technology student passionate about software develo
 
 ### 🚀 Featured Projects
 
-#### 📚 BookStore – Digital Book Marketplace
+#### 📚 [BookStore – Digital Book Marketplace](https://github.com/shaikakbar0712)
+
 **Technologies:** React.js, Node.js, Express.js, MongoDB, Bootstrap
 
 - Developed a full-stack online bookstore using the MERN stack.
@@ -48,9 +49,10 @@ I'm a final-year Information Technology student passionate about software develo
 - Added book browsing, category filtering and search functionality.
 - Developed wishlist, shopping cart, checkout and order tracking features.
 - Created seller and admin dashboards to manage books, users and orders.
-- Integrated REST APIs and MongoDB for efficient data management.
+- Integrated REST APIs and MongoDB for data management.
 
-#### 💼 Local Skills for Hire – Micro Job Portal
+#### 💼 [Local Skills for Hire – Micro Job Portal](https://github.com/shaikakbar0712)
+
 **Technologies:** React.js, Supabase
 
 - Developed a micro-job platform connecting students and unemployed individuals with local job opportunities.
@@ -60,7 +62,8 @@ I'm a final-year Information Technology student passionate about software develo
 - Integrated Supabase for user authentication and database management.
 - Designed a user-friendly interface to simplify access to local employment opportunities.
 
-#### 🌼 Pollen Classification – Machine Learning Project
+#### 🌼 [Pollen Classification – Machine Learning Project](https://github.com/shaikakbar0712/classification_of_pollen-s_profiling)
+
 **Technologies:** Python, Scikit-learn, Jupyter Notebook
 
 - Developed a machine learning project to classify pollen samples based on their characteristics.
@@ -70,25 +73,30 @@ I'm a final-year Information Technology student passionate about software develo
 - Performed data visualization and analysis to understand dataset patterns.
 - Explored machine learning techniques for pollen classification.
 
-#### 🥒 Homemade Pickles and Snacks – Website
+#### 🥒 [Homemade Pickles and Snacks – Website](https://homemadepickles-and-snacks.onrender.com/)
+
 **Technologies:** HTML5, CSS3, JavaScript
 
 - Developed a website to showcase and promote homemade pickles and traditional snacks.
 - Organized products into categories such as Veg Pickles, Non-Veg Pickles and Snacks.
 - Implemented customer login and admin login interfaces.
 - Designed an attractive and user-friendly interface to display products.
-- Highlighted product information and features through dedicated website sections.
+- Highlighted product information through dedicated website sections.
 - Deployed the website using Render for online accessibility.
 
-**Live Website:** [HomeMade Pickles & Snacks](https://homemadepickles-and-snacks.onrender.com/)
+**🌐 Live Website:** [Homemade Pickles and Snacks](https://homemadepickles-and-snacks.onrender.com/)
 
 ---
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaikakbar0712&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shaikakbar0712&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaikakbar0712&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shaikakbar0712&layout=compact&theme=tokyonight)
+
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shaikakbar0712&theme=tokyonight)
 
 ---
 
@@ -102,4 +110,5 @@ I'm a final-year Information Technology student passionate about software develo
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!  
+💡 Feel free to explore my repositories and connect with me.
