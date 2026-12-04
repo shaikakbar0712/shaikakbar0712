@@ -40,20 +40,47 @@ I'm a final-year Information Technology student passionate about software develo
 
 ### 🚀 Featured Projects
 
-**1. BookStore – Digital Book Marketplace**
-- MERN Stack application for browsing and purchasing books.
-- Includes authentication, search, wishlist, cart and order tracking.
+#### 📚 BookStore – Digital Book Marketplace
+**Technologies:** React.js, Node.js, Express.js, MongoDB, Bootstrap
 
-**2. Local Skills for Hire**
-- A React and Supabase-based platform connecting people with local job opportunities.
-- Supports job posting, browsing and applications.
+- Developed a full-stack online bookstore using the MERN stack.
+- Implemented user authentication with customer, seller and admin roles.
+- Added book browsing, category filtering and search functionality.
+- Developed wishlist, shopping cart, checkout and order tracking features.
+- Created seller and admin dashboards to manage books, users and orders.
+- Integrated REST APIs and MongoDB for efficient data management.
 
-**3. Pollen Classification**
-- Machine learning project for pollen image classification.
-- Uses Python and Scikit-learn for preprocessing and classification.
+#### 💼 Local Skills for Hire – Micro Job Portal
+**Technologies:** React.js, Supabase
 
-**4. Homemade Pickles and Snacks**
-- Responsive website developed using HTML, CSS and JavaScript.
+- Developed a micro-job platform connecting students and unemployed individuals with local job opportunities.
+- Implemented separate functionalities for job posters and job seekers.
+- Enabled users to post, browse and apply for local jobs.
+- Included job categories such as tutoring, gardening, delivery and cleaning.
+- Integrated Supabase for user authentication and database management.
+- Designed a user-friendly interface to simplify access to local employment opportunities.
+
+#### 🌼 Pollen Classification – Machine Learning Project
+**Technologies:** Python, Scikit-learn, Jupyter Notebook
+
+- Developed a machine learning project to classify pollen samples based on their characteristics.
+- Performed data preprocessing and cleaning to prepare the dataset.
+- Applied feature extraction and feature engineering techniques.
+- Used Scikit-learn to implement machine learning classification methods.
+- Performed data visualization and analysis to understand dataset patterns.
+- Explored machine learning techniques for pollen classification.
+
+#### 🥒 Homemade Pickles and Snacks – Website
+**Technologies:** HTML5, CSS3, JavaScript
+
+- Developed a website to showcase and promote homemade pickles and traditional snacks.
+- Organized products into categories such as Veg Pickles, Non-Veg Pickles and Snacks.
+- Implemented customer login and admin login interfaces.
+- Designed an attractive and user-friendly interface to display products.
+- Highlighted product information and features through dedicated website sections.
+- Deployed the website using Render for online accessibility.
+
+**Live Website:** [HomeMade Pickles & Snacks](https://homemadepickles-and-snacks.onrender.com/)
 
 ---
 
